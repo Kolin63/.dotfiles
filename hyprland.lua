@@ -35,6 +35,7 @@ hl.config({
 
   misc = {
     bell_sound = "none",
+    disable_autoreload = true,
   },
 
   ecosystem = {
