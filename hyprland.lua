@@ -112,6 +112,17 @@ local function set_layout(layout)
   hl.timer(function() update_tags_cache() end, { timeout = 1, type = "oneshot" })
 end
 
+local function resize(amt)
+  local workspace = hl.get_active_special_workspace() or hl.get_active_workspace()
+  if not workspace then return end
+  if workspace.tiled_layout ~= "master" then return end
+
+  local current = hl.get_active_window()
+  size = current.size
+  size.x = size.x + amt
+  hl.dispatch(hl.dsp.window.resize(size))
+end
+
 local mainMod = "SUPER"
 
 -- https://wiki.hypr.land/configuring/core/binds/ for more
@@ -133,15 +144,6 @@ hl.bind(mainMod .. " + SHIFT + L", hl.dsp.exec_cmd("waylock"))
 
 hl.bind(mainMod .. " + j",  hl.dsp.window.cycle_next({ tiled = true }))
 hl.bind(mainMod .. " + k",  hl.dsp.window.cycle_next({ tiled = true, next = false }))
-
-hl.bind(mainMod .. " + mouse:272", function()
-  set_floating()
-  hl.dispatch(hl.dsp.window.drag())
-end)
-hl.bind(mainMod .. " + mouse:273", function()
-  set_floating()
-  hl.dispatch(hl.dsp.window.resize())
-end)
 
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("bash /home/colin/.dotfiles/scripts/volctl up 5"), { locked = true, repeating = true })
 hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("bash /home/colin/.dotfiles/scripts/volctl down 5"), { locked = true, repeating = true })
@@ -177,6 +179,18 @@ for i = 1, 10 do
       update_tags_cache()
     end)
 end
+
+hl.bind(mainMod .. " + mouse:272", function()
+  set_floating()
+  hl.dispatch(hl.dsp.window.drag())
+end)
+hl.bind(mainMod .. " + mouse:273", function()
+  set_floating()
+  hl.dispatch(hl.dsp.window.resize())
+end)
+
+hl.bind(mainMod .. " + L", function() resize(100) end, { repeating = true })
+hl.bind(mainMod .. " + H", function() resize(-100) end, { repeating = true })
 
 -- https://wiki.hypr.land/configuring/core/rules/
 
