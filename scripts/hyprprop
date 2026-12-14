@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+
+prop="$(hyprctl -i 0 -j activewindow)"
+title="$(jq -r .title <<< "$prop")"
+class="$(jq -r .class <<< "$prop")"
+tags="$(jq -r .tags <<< "$prop")"
+
+msg="Title: $title\nClass: $class\nTags: $tags"
+
+echo -e "$msg"
+echo -e "$msg" >> /tmp/hyprprop.txt
+
+notify-send -t 10000 "$title" "$msg"

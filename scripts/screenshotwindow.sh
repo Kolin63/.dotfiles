@@ -1,13 +1,6 @@
 #!/usr/bin/env bash
 
-# https://codeberg.org/dwl/dwl-patches/src/branch/main/patches/spawninfo/screenshotwin
-
-# Get client info
-read -r PID
-read -r TITLE
-read -r APPID
-read -r TAGS
-read -r GEOMETRY
+GEOMETRY=$1
 
 if [[ -z "$GEOMETRY" ]]; then
   exit 1
@@ -21,8 +14,6 @@ while [[ -e "$file" ]]; do
   i=$(( $i + 1 ))
 done
 
-# Grab the screenshot! Very conveniently, GEOMETRY format matches the one
-# expected by grim
 grim -g "$GEOMETRY" "$file" || exit
 
 wl-copy -t image/png < "$file"

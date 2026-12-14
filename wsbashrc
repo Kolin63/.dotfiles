@@ -12,9 +12,11 @@ if [ ! -e /tmp/.sbashrcWasRan ]; then
 fi
 
 nohup awww-daemon &
-awww img -t none $HOME/.dotfiles/dwl/wallpaper.jpg
+awww img -t none $HOME/.dotfiles/wallpaper.jpg
 
 nohup mako &
+
+nohup maybar &
 
 if [[ -z "$WAYLAND_DISPLAY" ]]; then
   export WAYLAND_DISPLAY="wayland-0"

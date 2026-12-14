@@ -35,11 +35,16 @@ mkdir $HOME/.config &> /dev/null
 mkdir $HOME/.config/gh &> /dev/null
 mkdir $HOME/.config/foot &> /dev/null
 mkdir $HOME/.config/mako &> /dev/null
+mkdir $HOME/.config/waybar &> /dev/null
+mkdir $HOME/.config/maybar &> /dev/null
 
 sym $HOME/.dotfiles/nvim                    $HOME/.config/nvim
 sym $HOME/.dotfiles/emacs                   $HOME/.config/emacs
 sym $HOME/.dotfiles/emacs.el                $HOME/.emacs.el
-sym $HOME/.dotfiles/dwl/dwl                 /usr/bin/dwl sudo
+sym $HOME/.dotfiles/hyprland.lua            $HOME/.config/hypr/hyprland.lua
+sym $HOME/.dotfiles/waybar.jsonc            $HOME/.config/waybar/config.jsonc
+sym $HOME/.dotfiles/waybar.css              $HOME/.config/waybar/style.css
+sym $HOME/.dotfiles/maybar.yml              $HOME/.config/maybar/config.yml
 sym $HOME/.dotfiles/bashrc                  $HOME/.bashrc
 sym $HOME/.dotfiles/gh.yml                  $HOME/.config/gh/config.yml
 sym $HOME/.dotfiles/git.conf                $HOME/.gitconfig
@@ -54,3 +59,5 @@ sym $HOME/.dotfiles/keyd.conf               /etc/keyd/default.conf sudo
 
 # does not allow symlink:
 sudo cp $HOME/.dotfiles/systemd-boot.conf /boot/loader/loader.conf
+
+hyprctl -i 0 reload &> /dev/null

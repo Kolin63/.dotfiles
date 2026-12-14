@@ -1,6 +1,12 @@
 #!/usr/bin/env bash
 
 raw=$(upower -b)
+
+if [[ -z "$raw" ]]; then
+  notify-send -t 2000 "No Battery" "Are you on a laptop?"
+  exit
+fi
+
 perc=$(echo "$raw" | grep "perc" | awk '{print $2}')
 tm=$(echo $(echo "$raw" | grep "time"))
 

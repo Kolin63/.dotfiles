@@ -35,6 +35,8 @@ alias yay="yay --answerclean None --answerdiff None"
 
 alias open="xdg-open"
 
+alias hyprctl="hyprctl -i 0"
+
 export PATH="$PATH:$HOME/.local/bin"
 export PATH="$PATH:/usr/scripts"
 export PATH="$PATH:$HOME/.local/share/applications"

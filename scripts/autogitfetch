@@ -3,13 +3,11 @@
 # fetches git repos
 # meant to be run on startup with hcup
 
-dirs=( "$HOME/.dotfiles" "$HOME/.dotfiles/dwl" "$HOME/Projects/*" )
+dirs=( "$HOME/.dotfiles" "$HOME/Projects/*" )
 
 for d in ${dirs[@]}; do
   cd $d && git pull
 done
-
-cd "$HOME/.dotfiles/dwl" && make
 
 if [[ ! -d "$HOME/.ssh" ]]; then
   mkdir $HOME/.ssh
