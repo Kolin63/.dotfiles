@@ -1,6 +1,7 @@
 [delete]>[rwin]
-[rwin]>[delete]
+[rwin]>[lalt]
 [home]>[kpshift]
 [kp-home]>[kpshift]
 [end]>[`]
+[`]>[delete]
 [caps]>[escape]
