@@ -77,8 +77,8 @@ local function update_tags_cache()
   end
 
   local mode = "[?] "
-  if current.tiled_layout == "master" then mode = "[]= "
-  elseif current.tiled_layout == "monocle" then mode = "[M] "
+  if current.tiled_layout == "master" then mode = " []= "
+  elseif current.tiled_layout == "monocle" then mode = " [M] "
   end
 
   local window = hl.get_active_window()
