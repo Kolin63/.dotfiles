@@ -43,6 +43,7 @@ sym $HOME/.dotfiles/emacs.el                $HOME/.emacs.el
 sym $HOME/.dotfiles/hyprland.lua            $HOME/.config/hypr/hyprland.lua
 sym $HOME/.dotfiles/maybar.yml              $HOME/.config/maybar/config.yml
 sym $HOME/.dotfiles/bashrc                  $HOME/.bashrc
+sym $HOME/.dotfiles/bashrc                  /root/.bashrc sudo
 sym $HOME/.dotfiles/gh.yml                  $HOME/.config/gh/config.yml
 sym $HOME/.dotfiles/git.conf                $HOME/.gitconfig
 sym $HOME/.dotfiles/grub.conf               /etc/default/grub sudo
