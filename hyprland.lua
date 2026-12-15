@@ -191,7 +191,11 @@ end)
 
 hl.bind(mainMod .. " + L", function() resize(100) end, { repeating = true })
 hl.bind(mainMod .. " + H", function() resize(-100) end, { repeating = true })
-hl.bind(mainMod .. " + Z", hl.dsp.layout("swapwithmaster master"))
+hl.bind(mainMod .. " + Z", function()
+  local win = hl.get_active_window()
+  hl.dispatch(hl.dsp.layout("swapwithmaster master"))
+  hl.dispatch(hl.dsp.focus({ window = win }))
+end)
 
 -- https://wiki.hypr.land/configuring/core/rules/
 
