@@ -191,6 +191,7 @@ end)
 
 hl.bind(mainMod .. " + L", function() resize(100) end, { repeating = true })
 hl.bind(mainMod .. " + H", function() resize(-100) end, { repeating = true })
+hl.bind(mainMod .. " + Z", hl.dsp.layout("swapwithmaster master"))
 
 -- https://wiki.hypr.land/configuring/core/rules/
 
