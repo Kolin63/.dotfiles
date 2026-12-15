@@ -195,18 +195,47 @@ hl.bind(mainMod .. " + H", function() resize(-100) end, { repeating = true })
 -- https://wiki.hypr.land/configuring/core/rules/
 
 hl.window_rule({
-    -- Fix some dragging issues with XWayland
-    name  = "fix-xwayland-drags",
-    match = {
-        class      = "^$",
-        title      = "^$",
-        xwayland   = true,
-        float      = true,
-        fullscreen = false,
-        pin        = false,
-    },
+  -- Fix some dragging issues with XWayland
+  name  = "fix-xwayland-drags",
+  match = {
+    class      = "^$",
+    title      = "^$",
+    xwayland   = true,
+    float      = true,
+    fullscreen = false,
+    pin        = false,
+  },
 
-    no_focus = true,
+  no_focus = true,
+})
+
+hl.window_rule({
+  match = { class = "firefox" },
+  workspace = "2 silent"
+})
+hl.window_rule({
+  match = { class = "Aseprite" },
+  workspace = "3 silent"
+})
+hl.window_rule({
+  match = { class = "PandoraLauncher" },
+  workspace = "4 silent"
+})
+hl.window_rule({
+  match = { class = "com.mojang.minecraft" },
+  workspace = "4 silent"
+})
+hl.window_rule({
+  match = { class = "steam" },
+  workspace = "4 silent"
+})
+hl.window_rule({
+  match = { class = "discord" },
+  workspace = "8 silent"
+})
+hl.window_rule({
+  match = { class = "Spotify" },
+  workspace = "9 silent"
 })
 
 for i = 1, 9 do
