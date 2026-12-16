@@ -133,7 +133,7 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("bash /home/colin/.dotfiles/scripts/e
 hl.bind(mainMod .. " + T", function() set_layout("master") end)
 hl.bind(mainMod .. " + M", function() set_layout("monocle") end)
 hl.bind(mainMod .. " + SHIFT + SPACE", function() set_floating("toggle") end)
-hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ action = "toggle" }))
+hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd("foot"))
 hl.bind(mainMod .. " + SEMICOLON", hl.dsp.exec_cmd("firefox"))
