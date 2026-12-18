@@ -158,3 +158,5 @@
 🍏 Green Apple
 🍎 Red Apple
 🖊️ Pen
+❄️ Snowflake
+🌱 Seedling
