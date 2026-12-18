@@ -134,7 +134,6 @@
 ⌛ Hourglass
 ⏳ Hourglass With Flowing Sand
 ⏱️ Stopwatch
-⏰ Alarm Clock
 🛡️ Shield
 🔗 Link
 👀 Eyes
@@ -168,3 +167,48 @@
 μ Mu
 τ Tau
 ζ Zeta
+🚗 Car
+🕒 Clock
+⏰ Alarm Clock
+🕰️ Mantelpiece Clock
+⏲️ Timer Clock
+🕖 Clock Seven
+🕙 Clock Ten
+🕕 Clock Six
+🕑 Clock Two
+🕒 Clock Three
+🕛 Clock Twelve
+🕘 Clock Nine
+🕓 Clock Four
+🕚 Clock Eleven
+🕐 Clock One
+🕔 Clock Five
+🕗 Clock Eight
+🕡 Clock Six-Thirty
+🕢 Clock Seven-Thirty
+🕣 Clock Eight-Thirty
+🕞 Clock Three-Thirty
+🕤 Clock Nine-Thirty
+🍴 Fork and Knife
+🍽️ Fork and Knife with Plate
+🥄 Spoon
+♭ Flat
+♯ Sharp
+♮ Music Natural Sign
+🎶 Musical Notes
+🎼 Musical Score
+🎵 Musical Note
+🪕 Banjo
+🪗 Accordion
+🎹 Musical Keyboard
+🎷 Saxophone
+🎛️ Control Knobs
+🪉 Harp
+🎚️ Level Slider
+🎺 Trumpet
+🎻 Violin
+🎙️ Studio Microphone
+🎤 Microphone
+🎸 Guitar
+🥁 Drum
+🪘 Long Drum
