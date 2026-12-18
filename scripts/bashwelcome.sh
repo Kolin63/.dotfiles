@@ -59,7 +59,7 @@ pad_right_n=$(( $cols / 2 - $hora_raw_len / 2 - $host_raw_len - 1 ))
 pad_right="$(printf "%-${pad_right_n}s" " ")"
 
 if [[ $in_tmux -eq 0 ]]; then
-  echo -e "${cow}\n\n\n\n  ${greet}${pad_left}${hora}${pad_right}${host}\e[0m\n"
+  echo -e "${cow}\n\n\n\n  ${greet}${pad_left}${hora}${pad_right}${host}\e[0m\n\n${host}"
 else
   echo -e "${host}\e[0m"
 fi
