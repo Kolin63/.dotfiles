@@ -223,6 +223,10 @@ hl.window_rule({
   workspace = "3 silent"
 })
 hl.window_rule({
+  match = { class = "org.freecad.FreeCAD" },
+  workspace = "3 silent"
+})
+hl.window_rule({
   match = { class = "PandoraLauncher" },
   workspace = "4 silent"
 })
