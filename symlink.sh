@@ -36,7 +36,7 @@ mkdir $HOME/.config/gh &> /dev/null
 mkdir $HOME/.config/foot &> /dev/null
 mkdir $HOME/.config/mako &> /dev/null
 mkdir $HOME/.config/maybar &> /dev/null
-mkdir $HOME/.config/hyprland &> /dev/null
+mkdir $HOME/.config/hypr &> /dev/null
 
 sym $HOME/.dotfiles/nvim                    $HOME/.config/nvim
 sym $HOME/.dotfiles/emacs                   $HOME/.config/emacs
