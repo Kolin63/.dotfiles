@@ -160,3 +160,11 @@
 🖊️ Pen
 ❄️ Snowflake
 🌱 Seedling
+° Degree
+π Pi
+θ Theta
+× Multiplication
+÷ Division
+μ Mu
+τ Tau
+ζ Zeta
