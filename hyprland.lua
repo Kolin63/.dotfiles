@@ -256,7 +256,9 @@ hl.on("window.close", function()
   hl.timer(function() update_tags_cache() end, { timeout = 1, type = "oneshot" })
 end)
 hl.on("window.title", function() update_tags_cache() end)
-hl.on("hyprland.start", function() update_tags_cache() end)
+hl.on("hyprland.start", function()
+  hl.timer(function() update_tags_cache() end, { timeout = 1, type = "oneshot" })
+end)
 
 -- https://wiki.hypr.land/configuring/core/advanced-configuration/permissions/
 
