@@ -36,6 +36,7 @@ mkdir $HOME/.config/gh &> /dev/null
 mkdir $HOME/.config/foot &> /dev/null
 mkdir $HOME/.config/mako &> /dev/null
 mkdir $HOME/.config/maybar &> /dev/null
+mkdir $HOME/.config/hyprland &> /dev/null
 
 sym $HOME/.dotfiles/nvim                    $HOME/.config/nvim
 sym $HOME/.dotfiles/emacs                   $HOME/.config/emacs
@@ -43,13 +44,11 @@ sym $HOME/.dotfiles/emacs.el                $HOME/.emacs.el
 sym $HOME/.dotfiles/hyprland.lua            $HOME/.config/hypr/hyprland.lua
 sym $HOME/.dotfiles/maybar.yml              $HOME/.config/maybar/config.yml
 sym $HOME/.dotfiles/bashrc                  $HOME/.bashrc
-sym $HOME/.dotfiles/bashrc                  /root/.bashrc sudo
 sym $HOME/.dotfiles/gh.yml                  $HOME/.config/gh/config.yml
 sym $HOME/.dotfiles/git.conf                $HOME/.gitconfig
 sym $HOME/.dotfiles/grub.conf               /etc/default/grub sudo
 sym $HOME/.dotfiles/tmux.conf               $HOME/.tmux.conf
 sym $HOME/.dotfiles/vimrc                   $HOME/.vimrc
-sym $HOME/.dotfiles/vimrc                   /root/.vimrc sudo
 sym $HOME/.dotfiles/ly-dm-lockscreen.ini    /etc/ly/config.ini sudo
 sym $HOME/.dotfiles/foot.ini                $HOME/.config/foot/foot.ini
 sym $HOME/.dotfiles/mako.conf               $HOME/.config/mako/config
