@@ -1,3 +1,5 @@
+in_tmux=0
+
 # cow
 cow_og="$(bash $HOME/.dotfiles/scripts/wisecow)"
 cow_lines_n=$(echo "$cow_og" | wc -l)
@@ -25,7 +27,7 @@ host="\e[0;90m$host_raw"
 
 # padding
 if [[ ! -z "$TMUX" ]]; then
-  exit 0
+  in_tmux=1
 fi
 if [[ -z "$cols" ]]; then
   cols="$(tput cols)"
@@ -56,4 +58,8 @@ pad_left="$(printf "%-${pad_left_n}s" " ")"
 pad_right_n=$(( $cols / 2 - $hora_raw_len / 2 - $host_raw_len - 1 ))
 pad_right="$(printf "%-${pad_right_n}s" " ")"
 
-echo -e "\n${cow}\n\n\n\n  ${greet}${pad_left}${hora}${pad_right}${host}\e[0m  \n"
+if [[ $in_tmux -eq 0 ]]; then
+  echo -e "${cow}\n\n\n\n  ${greet}${pad_left}${hora}${pad_right}${host}\e[0m\n"
+else
+  echo -e "${host}\e[0m"
+fi
