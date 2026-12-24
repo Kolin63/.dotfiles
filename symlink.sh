@@ -38,10 +38,13 @@ mkdir $HOME/.config/mako &> /dev/null
 mkdir $HOME/.config/maybar &> /dev/null
 mkdir $HOME/.config/hypr &> /dev/null
 
+touch $HOME/.dotfiles/lhyprland.lua
+
 sym $HOME/.dotfiles/nvim                    $HOME/.config/nvim
 sym $HOME/.dotfiles/emacs                   $HOME/.config/emacs
 sym $HOME/.dotfiles/emacs.el                $HOME/.emacs.el
 sym $HOME/.dotfiles/hyprland.lua            $HOME/.config/hypr/hyprland.lua
+sym $HOME/.dotfiles/lhyprland.lua           $HOME/.config/hypr/lhyprland.lua
 sym $HOME/.dotfiles/maybar.yml              $HOME/.config/maybar/config.yml
 sym $HOME/.dotfiles/bashrc                  $HOME/.bashrc
 sym $HOME/.dotfiles/gh.yml                  $HOME/.config/gh/config.yml
