@@ -45,7 +45,6 @@ sym $HOME/.dotfiles/emacs                   $HOME/.config/emacs
 sym $HOME/.dotfiles/emacs.el                $HOME/.emacs.el
 sym $HOME/.dotfiles/hyprland.lua            $HOME/.config/hypr/hyprland.lua
 sym $HOME/.dotfiles/lhyprland.lua           $HOME/.config/hypr/lhyprland.lua
-sym $HOME/.dotfiles/maybar.yml              $HOME/.config/maybar/config.yml
 sym $HOME/.dotfiles/bashrc                  $HOME/.bashrc
 sym $HOME/.dotfiles/gh.yml                  $HOME/.config/gh/config.yml
 sym $HOME/.dotfiles/git.conf                $HOME/.gitconfig
@@ -56,6 +55,12 @@ sym $HOME/.dotfiles/ly-dm-lockscreen.ini    /etc/ly/config.ini sudo
 sym $HOME/.dotfiles/foot.ini                $HOME/.config/foot/foot.ini
 sym $HOME/.dotfiles/mako.conf               $HOME/.config/mako/config
 sym $HOME/.dotfiles/keyd.conf               /etc/keyd/default.conf sudo
+
+if [[ "$(cat /etc/hostname)" == "colinslaptop" ]]; then
+  sym $HOME/.dotfiles/maybar-laptop.yml     $HOME/.config/maybar/config.yml
+else
+  sym $HOME/.dotfiles/maybar.yml            $HOME/.config/maybar/config.yml
+fi
 
 # does not allow symlink:
 sudo cp $HOME/.dotfiles/systemd-boot.conf /boot/loader/loader.conf
