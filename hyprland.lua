@@ -31,6 +31,9 @@ hl.config({
     follow_mouse = 1,
     sensitivity = -0.93,
     natural_scroll = true,
+    touchpad = {
+      natural_scroll = true,
+    },
   },
 
   misc = {
