@@ -227,3 +227,10 @@ License
 - Have a REUSE.toml in the sources root. You can use `pkgctl license setup` to
   generate a reasonable config to get you started.
 - Make sure to run `pkgctl license check` and that it returns no errors.
+
+Checking
+- Use namcap to check PKGBUILDs for common packaging mistakes.
+- Use shellcheck to check PKGBUILDs for common scripting mistakes.
+```bash
+shellcheck --shell=bash --exclude=SC2034,SC2154,SC2164 PKGBUILD
+```
