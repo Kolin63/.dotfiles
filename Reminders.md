@@ -206,3 +206,24 @@ Don't forget to make rc.local executable
 
 Then, just run `systemctl enable rc-local.service` as root to enable it. You can
 also test it/run it now by running `systemctl start rc-local.service`.
+
+## AUR Maintaining
+Update checksums:
+```bash
+makepkg -g
+```
+
+Update .SRCINFO:
+```bash
+makepkg --printsrcinfo > .SRCINFO
+```
+
+License
+- Have a LICENSE file in the sources root with exactly this content
+  ```
+  https://gitlab.archlinux.org/archlinux/devtools/-/blob/master/data/LICENSE?ref_type=heads.
+  ```
+  This is Arch Linux's 0BSD license for packages.
+- Have a REUSE.toml in the sources root. You can use `pkgctl license setup` to
+  generate a reasonable config to get you started.
+- Make sure to run `pkgctl license check` and that it returns no errors.
