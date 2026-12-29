@@ -11,6 +11,7 @@ SortIncludes:
 AllowShortEnumsOnASingleLine: True
 BreakAfterReturnType: AllDefinitions
 BracedInitializerIndentWidth: 2
+ContinuationIndentWidth: 2
 AlignConsecutiveShortCaseStatements:
   Enabled: true
   AcrossEmptyLines: true
